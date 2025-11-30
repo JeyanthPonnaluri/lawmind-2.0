@@ -1,0 +1,133 @@
+agents:
+  document_intelligence:
+    name: "Document Intelligence Agent"
+    model: "gemini-2.0-flash-exp"
+    temperature: 0.1
+    max_tokens: 8000
+    capabilities:
+      - pdf_extraction
+      - ocr
+      - entity_recognition
+      - semantic_chunking
+      - metadata_extraction
+    
+  legal_retrieval:
+    name: "Legal Retrieval Agent"
+    model: "gemini-2.0-flash-exp"
+    temperature: 0.2
+    max_tokens: 4000
+    capabilities:
+      - semantic_search
+      - keyword_search
+      - metadata_filtering
+      - reranking
+      - multi_vector_retrieval
+    
+  case_law_linking:
+    name: "Case Law Linking Agent"
+    model: "gemini-2.0-flash-exp"
+    temperature: 0.3
+    max_tokens: 6000
+    capabilities:
+      - case_detection
+      - citation_extraction
+      - precedent_matching
+      - landmark_case_suggestion
+    
+  reasoning_analysis:
+    name: "Reasoning & Analysis Agent"
+    model: "gemini-2.0-flash-thinking-exp"
+    temperature: 0.4
+    max_tokens: 16000
+    capabilities:
+      - irac_analysis
+      - tree_of_thought
+      - statutory_interpretation
+      - procedural_analysis
+      - chain_of_thought
+    
+  explanation:
+    name: "Explanation Agent"
+    model: "gemini-2.0-flash-exp"
+    temperature: 0.5
+    max_tokens: 8000
+    capabilities:
+      - role_based_explanation
+      - simplification
+      - technical_translation
+    roles:
+      - student
+      - police
+      - public
+      - lawyer
+      - judge
+    
+  memory_graph:
+    name: "Memory Graph Agent"
+    model: "gemini-2.0-flash-exp"
+    temperature: 0.2
+    max_tokens: 4000
+    capabilities:
+      - interaction_tracking
+      - concept_linking
+      - knowledge_graph_building
+      - conversational_continuity
+    
+  workflow:
+    name: "Workflow Orchestrator Agent"
+    model: "gemini-2.0-flash-exp"
+    temperature: 0.3
+    max_tokens: 8000
+    capabilities:
+      - task_planning
+      - agent_coordination
+      - multi_step_execution
+      - result_synthesis
+    
+  observability:
+    name: "Observability Agent"
+    model: "gemini-2.0-flash-exp"
+    temperature: 0.1
+    max_tokens: 2000
+    capabilities:
+      - logging
+      - tracing
+      - metrics
+      - safety_filtering
+      - response_scoring
+
+workflows:
+  analyze_fir:
+    steps:
+      - document_intelligence
+      - legal_retrieval
+      - reasoning_analysis
+      - explanation
+      - memory_graph
+    
+  prepare_bail_argument:
+    steps:
+      - document_intelligence
+      - case_law_linking
+      - legal_retrieval
+      - reasoning_analysis
+      - explanation
+    
+  irac_breakdown:
+    steps:
+      - document_intelligence
+      - legal_retrieval
+      - reasoning_analysis
+      - explanation
+    
+  compare_sections:
+    steps:
+      - legal_retrieval
+      - reasoning_analysis
+      - explanation
+    
+  police_procedure:
+    steps:
+      - legal_retrieval
+      - reasoning_analysis
+      - explanation

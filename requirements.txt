@@ -1,0 +1,64 @@
+# ============================================
+# CORE REQUIREMENTS (Essential - Fast Install)
+# ============================================
+
+# Core Dependencies
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# Google AI (Essential)
+google-generativeai>=0.3.2
+
+# Vector Store (Lightweight)
+chromadb>=0.4.22
+
+# PDF Processing (Essential)
+PyPDF2>=3.0.1
+pdfplumber>=0.10.3
+
+# Graph & Memory
+networkx>=3.2.1
+
+# Web Framework
+streamlit>=1.29.0
+
+# Utilities
+requests>=2.31.0
+tenacity>=8.2.3
+tqdm>=4.66.1
+python-dateutil>=2.8.2
+
+# Logging
+loguru>=0.7.2
+
+# Testing
+pytest>=7.4.3
+
+# ============================================
+# OPTIONAL REQUIREMENTS (Install if needed)
+# ============================================
+
+# Uncomment below if you need OCR for scanned PDFs:
+# pytesseract>=0.3.10
+# Pillow>=10.1.0
+# pdf2image>=1.16.3
+
+# Uncomment below if you need advanced NLP:
+# spacy>=3.7.2
+# transformers>=4.36.0
+
+# Uncomment below if you need additional features:
+# sentence-transformers>=2.2.2
+# neo4j>=5.15.0
+# streamlit-agraph>=0.0.45
+# aiohttp>=3.9.1
+# opentelemetry-api>=1.22.0
+# opentelemetry-sdk>=1.22.0
+
+# Development tools (optional):
+# black>=23.12.1
+# flake8>=6.1.0
+# mypy>=1.7.1
+# pytest-asyncio>=0.21.1
+# pytest-cov>=4.1.0

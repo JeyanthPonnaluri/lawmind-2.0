@@ -1,0 +1,23 @@
+# Minimal Requirements for LawMind AI 2.0
+# Fast installation - only essential packages
+
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+google-generativeai>=0.3.2
+chromadb>=0.4.22
+PyPDF2>=3.0.1
+pdfplumber>=0.10.3
+networkx>=3.2.1
+streamlit>=1.29.0
+requests>=2.31.0
+tenacity>=8.2.3
+tqdm>=4.66.1
+python-dateutil>=2.8.2
+loguru>=0.7.2
+pytest>=7.4.3
+pyyaml>=6.0.1
+
+# Image processing (needed for PDF image extraction)
+pdf2image>=1.16.3
+Pillow>=10.1.0
